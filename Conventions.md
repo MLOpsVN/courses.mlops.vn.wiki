@@ -22,7 +22,7 @@
 ## Custom CSS
 
 - Custom CSS nên được đặt tại `docs/assets/stylesheets/styles.css`
-- Nếu cần tạo thêm file CSS, sau khi tạo cần chỉ rõ đường dẫn tới file CSS đó trong file `mkdocs.yml`. Ví dụ:
+- Nếu muốn tạo thêm file CSS, cần đặt trong `docs/assets/stylesheets`. Sau khi tạo cần chỉ rõ đường dẫn tới file CSS đó trong file `mkdocs.yml`. Ví dụ:
   ```yaml
   extra_css: [assets/stylesheets/styles.css]
   ```
