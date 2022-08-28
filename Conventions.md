@@ -1,3 +1,7 @@
+## Dịch thuật
+
+- Xem tại [Translation Conventions](https://github.com/MLOpsVN/courses.mlops.vn/wiki/Translation-Conventions)
+
 ## Đường dẫn trong bài viết
 
 - Luôn sử dụng relative path thay vì absolute path khi có thể. Ví dụ: `../../../assets/images/abc.jpg`
