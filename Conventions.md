@@ -4,7 +4,7 @@
 
 ## Ảnh trong bài viết
 
-- Ảnh có bản quyền của MLOps VN cần được chèn thêm logo của MLOps VN
+- Ảnh có bản quyền của MLOps VN cần được chứa logo của MLOps VN
 - Đầu mỗi bài nên có một bức ảnh thể hiện chủ đề của bài viết
 - Luôn sử dụng attribute `loading="lazy"` trong thẻ `<img/>`
 - Ảnh không cần chú thích nguồn có thể được lấy từ [https://unsplash.com/](https://unsplash.com/)
