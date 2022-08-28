@@ -20,12 +20,12 @@ Nếu không tìm thấy khái niệm cần dịch trong danh sách này, các b
 - Deploy: Triển khai
 - Deployment: Triển khai
 - Development and production: Development và production
+- Drift: giữ nguyên (ví dụ: feature drift)
 <br/>
 
 - False positives: giữ nguyên
 - False alarm: giữ nguyên
 - Feature: giữ nguyên
-- Drift: giữ nguyên (ví dụ: feature drift)
 <br/>
 
 - Inference: giữ nguyên
@@ -34,6 +34,8 @@ Nếu không tìm thấy khái niệm cần dịch trong danh sách này, các b
 <br/>
 
 - Label: giữ nguyên
+<br/>
+
 - Machine learning: giữ nguyên
 - Metrics: giữ nguyên
 - ML engineer: giữ nguyên
