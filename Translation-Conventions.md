@@ -34,7 +34,6 @@ Nếu không tìm thấy khái niệm cần dịch trong danh sách này, các b
 <br/>
 
 - Label: giữ nguyên
-
 - Machine learning: giữ nguyên
 - Metrics: giữ nguyên
 - ML engineer: giữ nguyên
