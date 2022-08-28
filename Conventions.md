@@ -1,6 +1,6 @@
 ## Đường dẫn trong bài viết
 
-- Luôn sử dụng relative path thay vì absolute path. Ví dụ: `../../../assets/images/abc.jpg`
+- Luôn sử dụng relative path thay vì absolute path khi có thể. Ví dụ: `../../../assets/images/abc.jpg`
 
 ## Ảnh trong bài viết
 
