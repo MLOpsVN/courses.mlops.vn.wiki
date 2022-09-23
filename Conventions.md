@@ -36,8 +36,8 @@
 ## Bố cục bài viết
 - Gồm 3 phần chính:
   - Giới thiệu:
-    - Tóm tắt sơ qua về nội dung bài học trước (nếu có)
-    - Tóm tắt sơ qua về nội dung và những gì sẽ đạt được sau bài học này
+    - Tóm tắt về nội dung bài học trước (nếu có)
+    - Tóm tắt về nội dung và những gì sẽ đạt được sau bài học này
   - Nội dung chính:
   - Tổng kết: Tóm tắt về những gì đã học, những hạn chế và hướng phát triển để cải thiện thêm
 
@@ -51,4 +51,4 @@
   ```    
 
 ## Quy ước về note: 
-  Sử dụng expanded block với các loại note như ở đây: https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types
+Sử dụng expanded block với các loại note như ở đây: https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types
