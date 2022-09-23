@@ -34,7 +34,7 @@
 
 
 ## Bố cục bài viết
-- Gồm 3 phần chính:
+- Gồm 3 phần chính (sử dụng ## để đánh dấu từng phần):
   - Giới thiệu:
     - Tóm tắt về nội dung bài học trước (nếu có)
     - Tóm tắt về nội dung và những gì sẽ đạt được sau bài học này
