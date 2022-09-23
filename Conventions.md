@@ -31,3 +31,24 @@
   ```yaml
   extra_css: [assets/stylesheets/styles.css]
   ```
+
+
+## Bố cục bài viết
+- Gồm 3 phần chính:
+  - Giới thiệu:
+    - Tóm tắt sơ qua về nội dung bài học trước (nếu có)
+    - Tóm tắt sơ qua về nội dung và những gì sẽ đạt được sau bài học này
+  - Nội dung chính:
+  - Tổng kết: Tóm tắt về những gì đã học, những hạn chế và hướng phát triển để cải thiện thêm
+
+## Code block
+  - Code sẽ được trình bày như sau:
+  ```
+     ```py linenums="1" title="bubble_sort.py" 
+     print("Something") # (1)!
+     ```
+    1.  Look ma, less line noise!
+  ```    
+
+## Quy ước về note: 
+  Sử dụng expanded block với các loại note như ở đây: https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types
