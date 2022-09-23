@@ -51,4 +51,4 @@
   ```    
 
 ## Quy ước về note: 
-Sử dụng expanded block với các loại note như ở đây: https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types
+  - Sử dụng expanded block với các loại note như ở đây: https://squidfunk.github.io/mkdocs-material/reference/admonitions/#supported-types
