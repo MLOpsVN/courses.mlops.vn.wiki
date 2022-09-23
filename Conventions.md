@@ -42,7 +42,7 @@
   - **Tổng kết:** Tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm
 
 ## Code block
-  - Code sẽ được trình bày như sau:
+  - Code sẽ được trình bày đi kèm với line number và annotation để giải thích từng dòng code như sau:
   ```
      ```py linenums="1" title="bubble_sort.py" 
      print("Something") # (1)
