@@ -34,12 +34,12 @@
 
 ## Bố cục bài viết
 - Gồm 4 phần chính (sử dụng ## để đánh dấu từng phần):
-  - Giới thiệu:
+  - **Giới thiệu:**
     - Tóm tắt về nội dung bài học trước (nếu có)
     - Tóm tắt về nội dung và những gì sẽ đạt được sau bài học này
-  - Chuẩn bị môi trường: liệt kê các service trong platform liên quan tới bài học để user start
-  - Nội dung chính:
-  - Tổng kết: Tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm
+  - **Chuẩn bị môi trường:** liệt kê các service trong platform liên quan tới bài học để user start
+  - **Nội dung chính:**
+  - **Tổng kết:** Tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm
 
 ## Code block
   - Code sẽ được trình bày như sau:
