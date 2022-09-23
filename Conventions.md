@@ -45,7 +45,7 @@
   - Code sẽ được trình bày như sau:
   ```
      ```py linenums="1" title="bubble_sort.py" 
-     print("Something") # (1)!
+     print("Something") # (1)
      ```
     1.  Look ma, less line noise!
   ```    
