@@ -39,7 +39,7 @@
     - Tóm tắt về nội dung bài học trước (nếu có)
     - Tóm tắt về nội dung và những gì sẽ đạt được sau bài học này
   - Nội dung chính:
-  - Tổng kết: Tóm tắt về những gì đã học, những hạn chế và hướng phát triển để cải thiện thêm
+  - Tổng kết: Tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm
 
 ## Code block
   - Code sẽ được trình bày như sau:
