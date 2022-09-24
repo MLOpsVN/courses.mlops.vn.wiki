@@ -39,7 +39,7 @@
     - Tóm tắt về nội dung và những gì sẽ đạt được sau bài học này
   - **Môi trường phát triển** liệt kê các service trong platform liên quan tới bài học để user start (nếu có)
   - **Nội dung chính:**
-  - **Tổng kết:** tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm
+  - **Tổng kết:** tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm, và nội dung bài tiếp theo
 
 ## Code block
   - Code sẽ được trình bày đi kèm với line number và annotation để giải thích từng dòng code như sau:
