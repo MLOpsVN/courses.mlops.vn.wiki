@@ -37,7 +37,7 @@
   - **Giới thiệu:**
     - Tóm tắt về nội dung bài học trước (nếu có)
     - Tóm tắt về nội dung và những gì sẽ đạt được sau bài học này
-  - **Chuẩn bị môi trường:** liệt kê các service trong platform liên quan tới bài học để user start
+  - **Môi trường phát triển** liệt kê các service trong platform liên quan tới bài học để user start (nếu có)
   - **Nội dung chính:**
   - **Tổng kết:** tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm
 
