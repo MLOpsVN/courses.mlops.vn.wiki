@@ -7,8 +7,8 @@
 - Luôn sử dụng relative path thay vì absolute path khi có thể. Ví dụ: `../../../assets/images/abc.jpg`
 
 ## Quy ước về trường hợp sử dụng chữ in nghiêng và inline
-- Chữ in nghiêng: khái niệm mới
-- Inline: cho các đường dẫn ví dụ `data-pipeline/deployment/Dockerfile` 
+- **Chữ in nghiêng:** khái niệm mới
+- **Inline:** cho các đường dẫn ví dụ `data-pipeline/deployment/Dockerfile` 
 
 ## Ảnh trong bài viết
 
