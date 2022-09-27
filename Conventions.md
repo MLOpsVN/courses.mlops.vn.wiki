@@ -6,6 +6,10 @@
 
 - Luôn sử dụng relative path thay vì absolute path khi có thể. Ví dụ: `../../../assets/images/abc.jpg`
 
+## Quy ước về trường hợp sử dụng chữ in nghiêng và inline
+- Chữ in nghiêng: khái niệm mới
+- Inline: cho các đường dẫn ví dụ `data-pipeline/deployment/Dockerfile` 
+
 ## Ảnh trong bài viết
 
 - Đầu mỗi bài nên có một bức ảnh thể hiện chủ đề của bài viết
@@ -40,6 +44,7 @@
   - **Môi trường phát triển** liệt kê các service trong platform liên quan tới bài học để user start (nếu có)
   - **Nội dung chính:**
   - **Tổng kết:** tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm, và nội dung bài tiếp theo
+  - **Tài liệu tham khảo:**
   
 - Phần **Môi trường phát triển** chủ yếu xuất hiện ở các bài có nội dung thực hành
 
