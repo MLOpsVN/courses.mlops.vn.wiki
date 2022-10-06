@@ -40,10 +40,19 @@
 - Gồm 4 phần chính (sử dụng ## để đánh dấu từng phần):
   - **Giới thiệu:**
     - Tóm tắt về nội dung bài học trước (nếu có)
-    - Tóm tắt về nội dung và những gì sẽ đạt được sau bài học này
-  - **Môi trường phát triển** liệt kê các service trong platform liên quan tới bài học để user start (nếu có)
+    - Tóm tắt về nội dung bài học này
+      - Định nghĩa về nội dung chính sẽ học
+      - Tại sao nội dung này quan trọng? Ứng dụng của nó là gì? Được thực hiện trong những trường hợp nào?
+      - Sẽ làm được gì sau khi học xong
+  - **Môi trường phát triển**
+    - Liệt kê các service trong platform liên quan tới bài học để user start (nếu có)
+    - Liệt kê các tools sẽ được dùng? Để làm công việc gì?
   - **Nội dung chính:**
-  - **Tổng kết:** tóm tắt về những gì đã học, những hạn chế và hướng phát triển thêm, và nội dung bài tiếp theo
+  - **Tổng kết:**
+    - Tóm tắt về những gì đã học
+    - Các hạn chế
+    - Hướng phát triển thêm
+    - Nội dung bài tiếp theo
   - **Tài liệu tham khảo:**
   
 - Phần **Môi trường phát triển** chủ yếu xuất hiện ở các bài có nội dung thực hành
