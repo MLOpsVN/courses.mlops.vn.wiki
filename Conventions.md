@@ -44,8 +44,8 @@
       - Định nghĩa về nội dung chính sẽ học
       - Tại sao nội dung này quan trọng? Ứng dụng của nó là gì? Được thực hiện trong những trường hợp nào?
       - Sẽ làm được gì sau khi học xong
-  - **Môi trường phát triển**
-    - Liệt kê các service trong platform liên quan tới bài học để user start (nếu có)
+  - **Môi trường phát triển** (chủ yếu xuất hiện ở các bài có nội dung thực hành)
+    - Liệt kê các service trong platform liên quan tới bài học để user start
     - Liệt kê các tools sẽ được dùng? Để làm công việc gì?
   - **Nội dung chính:**
   - **Tổng kết:**
@@ -54,8 +54,6 @@
     - Hướng phát triển thêm
     - Nội dung bài tiếp theo
   - **Tài liệu tham khảo:**
-  
-- Phần **Môi trường phát triển** chủ yếu xuất hiện ở các bài có nội dung thực hành
 
 ## Code block
   - Code sẽ được trình bày đi kèm với line number và annotation để giải thích từng dòng code như sau:
