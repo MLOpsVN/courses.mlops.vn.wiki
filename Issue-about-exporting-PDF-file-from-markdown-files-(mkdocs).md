@@ -1,4 +1,4 @@
-Mermaid is a JavaScript-based diagramming and charting tool that uses Markdown-inspired text definitions and a renderer to create and modify complex diagrams. The main purpose of Mermaid is to help documentation catch up with development (cited from https://github.com/mermaid-js/mermaid)
+Mermaid is a JavaScript-based diagramming and charting tool that uses Markdown-inspired text definitions and a renderer to create and modify complex diagrams. The main purpose of Mermaid is to help documentation catch up with development (cited from [here](https://github.com/mermaid-js/mermaid)).
 In this project, we're using `mkdocs-material` with mermaid extension, configured as follows (in `mkdocs.yml`):
 
 ```yaml
